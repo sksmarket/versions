@@ -1,5 +1,7 @@
 {
   "webVersion": "0.0.1",
   "androidVersion": "1.0.8",
-  "windowsVersion": "1.0.8"
+  "windowsVersion": "1.0.8",
+  "androidApkSha256": "774170183aff799d3c46fea48bebaef1549f3fea54c6898bea1d68e53f6d302b",
+  "androidApkSize": 27236366
 }
