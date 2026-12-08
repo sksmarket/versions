@@ -2,7 +2,7 @@
   "webVersion": "0.0.1",
   "androidVersion": "1.0.8",
   "windowsVersion": "1.0.8",
-  "androidApkSha256": "5b09c715d7a76deb16a179655067b13de309141ecc12af493c7c527d567697ae",
+  "androidApkSha256": "cc1456da6fda67919f6231218bfc8ded62971b4d8786a18b42d90e56e4d30311",
   "androidApkSize": 27678982,
   "androidApkArm32Sha256": "39428cdc850d790b805d794316ff84736de43d030967b37aa3d1244cd16d8cc8",
   "androidApkArm32Size": 25998154
