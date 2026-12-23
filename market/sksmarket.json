@@ -1,8 +1,8 @@
 {
-  "androidVersionCode": "5.0.5",
-  "offlineAppVersionCode": "5.0.5",
-  "windowsVersionCode": "5.0.5",
-  "webVersionCode": "5.0.5",
+  "androidVersionCode": "5.0.6",
+  "offlineAppVersionCode": "5.0.6",
+  "windowsVersionCode": "5.0.6",
+  "webVersionCode": "5.0.6",
   "serviceVersion": 142,
   "updateHelperVersion": "3.0.3"
 }
